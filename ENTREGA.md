@@ -58,9 +58,10 @@ Esta captura la saqué desde mi terminal después de terminar las tareas del niv
 
 ![Revisión posterior a la resolución](evidencias/05-revision.png)
 
-Enlace al comentario o revisión:
+Enlace al comentario o revisión: https://github.com/AclNorth/practica-git-pareja/pull/1#pullrequestreview-6284543754
 
-Explicación:
+Explicación: 
+Al terminar todas las mejoras y *Pull Requests*, tanto mi compañero como yo actualizamos nuestras ramas `main` locales y comprobamos el resultado. En la primera imagen se ve la página web final funcionando en el navegador con todas las aportaciones de los dos integradas (el diseño adaptado, el color acordado, el botón actualizado y el saludo conjunto). En las capturas de nuestras terminales se muestra que ambos tenemos el árbol de trabajo limpio (`git status`) y exactamente el mismo identificador de último commit (`git rev-parse HEAD` -> `5a1fbccbafb166bc23fbf6d90da3f89c511e9ca1`). Esto demuestra que el proyecto final funciona correctamente y que nuestros repositorios locales y el remoto de GitHub están totalmente sincronizados en la misma versión.
 
 ### 5. Resultado final y sincronización
 
