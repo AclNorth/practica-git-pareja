@@ -43,7 +43,7 @@ Al hacer un git push origin main, Git no nos deja subir los cambios porque en Gi
 Para solucionarlo, hacemos un git pull --no-rebase origin main, que descarga los cambios de GitHub e intenta juntarlos con los nuestros.
 Al hacerlo, aparece un conflicto en style.css, porque nosotros y la otra persona hemos cambiado la misma parte del archivo.
 Git no sabe qué versión dejar, así que tenemos que decidirlo nosotros y arreglarlo manualmente.
-Así que entre los dos hemos decidido poner el color naranja
+Así que entre los dos hemos decidido poner el color naranja.
 
 ### 3. Integración de las ramas del nivel 2
 
