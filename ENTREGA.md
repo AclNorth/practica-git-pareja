@@ -50,6 +50,7 @@ Así que entre los dos hemos decidido poner el color naranja.
 ![Gráfico de ramas](evidencias/03-grafico-ramas.png)
 
 Explicación:
+Esta captura la saqué desde mi terminal después de terminar las tareas del nivel 2. En el gráfico de "git log" se ve cómo tanto mi compañero como yo trabajamos por separado en nuestras propias ramas ("mejora/pie" para añadir el pie de la tarjeta y "mejora/movil" para adaptarla a pantallas pequeñas) y cómo ambas se fueron integrando poco a poco en la rama principal ("main"). Esto demuestra que trabajar con ramas independientes nos permite avanzar en paralelo sin pisarnos el trabajo y mantener todo el historial bien ordenado.
 
 ### 4. Conflicto de la PR de A y revisión de la resolución
 
