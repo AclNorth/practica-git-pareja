@@ -14,9 +14,9 @@
 
 | Propuesta | Enlace | Autoría | Revisión | Resultado |
 | --- | --- | --- | --- | --- |
-| Saludo B (primera en integrarse) |https://github.com/AclNorth/practica-git-pareja/pull/2 | B | A | |
-| Saludo A y resolución |https://github.com/AclNorth/practica-git-pareja/pull/1 | A | B | |
-| Mejora propia del reto final | https://github.com/AclNorth/practica-git-pareja/pull/3| B | A | |
+| Saludo B (primera en integrarse) |https://github.com/AclNorth/practica-git-pareja/pull/2 | B | A |Aprobada y fusionada (merge) sin conflictos. |
+| Saludo A y resolución |https://github.com/AclNorth/practica-git-pareja/pull/1 | A | B | Conflicto resuelto, aprobada y fusionada.|
+| Mejora propia del reto final | https://github.com/AclNorth/practica-git-pareja/pull/3| B | A |Aprobada y fusionada tras revisión. |
 
 El enlace a la PR de esta documentación se entregará también en el aula virtual.
 
