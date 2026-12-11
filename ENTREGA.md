@@ -31,12 +31,19 @@ Guardad las imágenes en `evidencias/`. Para cada evidencia, indicad quién ejec
 ![Push de A rechazado](evidencias/01-push-rechazado.png)
 
 Explicación:
+Intenté subir mis cambios a GitHub con "git push", pero el sistema me lo rechazó porque mi compañero acababa de subir los suyos un momento antes y yo aún no tenía mi proyecto actualizado. Para arreglarlo, primero me descargué lo que había hecho mi compañero, junté su trabajo con el mío (como habíamos editado archivos diferentes no hubo ningún conflicto) y volví a subirlo todo ya unido. Esto demuestra que Git protege el repositorio para que no pises ni borres sin querer el trabajo de tu compañero.
+
 
 ### 2. Conflicto de color antes de resolver
 
 ![Marcas del conflicto y estado](evidencias/02-conflicto-color.png)
 
 Explicación:
+Al hacer un git push origin main, Git no nos deja subir los cambios porque en GitHub hay cambios que nosotros todavía no tenemos.
+Para solucionarlo, hacemos un git pull --no-rebase origin main, que descarga los cambios de GitHub e intenta juntarlos con los nuestros.
+Al hacerlo, aparece un conflicto en style.css, porque nosotros y la otra persona hemos cambiado la misma parte del archivo.
+Git no sabe qué versión dejar, así que tenemos que decidirlo nosotros y arreglarlo manualmente.
+Así que entre los dos hemos decidido poner el color naranja
 
 ### 3. Integración de las ramas del nivel 2
 
