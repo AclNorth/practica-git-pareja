@@ -98,10 +98,10 @@ Explicación:
 
 - Redacta: B
 - Revisa: A
-- Respuesta: • Hacer push de una rama: es simplemente subir tus cambios a GitHub en tu propia rama, sin meterlos todavía en main.
-• Abrir una PR: es pedirle a tu compañero que revise esos cambios antes de juntarlos.
-• Aprobarla (Approve): es darle el visto bueno después de revisar el código y probar que va bien.
-• Integrarla (Merge): es el paso final donde ya se meten definitivamente esos cambios dentro de main.
+- Respuesta: Hacer push de una rama: es simplemente subir tus cambios a GitHub en tu propia rama, sin meterlos todavía en main.
+  Abrir una PR: es pedirle a tu compañero que revise esos cambios antes de juntarlos.
+  Aprobarla (Approve): es darle el visto bueno después de revisar el código y probar que va bien.
+  Integrarla (Merge): es el paso final donde ya se meten definitivamente esos cambios dentro de main.
 
 ### Pregunta 5. Comparar formas de colaborar
 
@@ -109,9 +109,9 @@ Comparad el trabajo directo en `main`, las ramas con merge local y las PR. ¿Qu�
 
 - Redacta: A y B
 - Revisa: Ambos
-- Respuesta: • Trabajar directo en main: es lo más rápido, pero muy arriesgado porque si alguien sube algo a medias o con fallos rompe el proyecto para todos; solo te avisa si dos suben cosas a la vez.
-• Ramas con merge local: te deja trabajar sin molestar a main y arreglar conflictos en tu ordenador antes de subir nada, pero nadie revisa lo que haces antes de integrarlo.
-• Pull Requests (PR): es la forma más segura porque, además de separar cada mejora en su propia rama, obliga a que otra persona lea el código y lo pruebe antes de mezclarlo, pillando fallos que a ti se te hayan podido pasar.
+- Respuesta: Trabajar directo en main: es lo más rápido, pero muy arriesgado porque si alguien sube algo a medias o con fallos rompe el proyecto para todos; solo te avisa si dos suben cosas a la vez.
+  Ramas con merge local: te deja trabajar sin molestar a main y arreglar conflictos en tu ordenador antes de subir nada, pero nadie revisa lo que haces antes de integrarlo.
+  Pull Requests (PR): es la forma más segura porque, además de separar cada mejora en su propia rama, obliga a que otra persona lea el código y lo pruebe antes de mezclarlo, pillando fallos que a ti se te hayan podido pasar.
 
 ## Reflexiones individuales
 
