@@ -74,6 +74,9 @@ Incluid también una captura de cada terminal con `git status` y `git rev-parse 
 ![Comprobación de B](evidencias/08-estado-b.png)
 
 Explicación:
+**Explicación:**
+Al acabar todo, mi compañero y yo actualizamos nuestros proyectos desde "main" para comprobar el resultado. En la primera foto se ve la web terminada con todos nuestros cambios unidos (el color naranja, el nuevo texto del botón y el pie de página). En las fotos de nuestras terminales se ve que ninguno tiene cambios pendientes ("git status") y que ambos tenemos exactamente el mismo código del último guardado ("git rev-parse HEAD" -> "5a1fbccbafb166bc23fbf6d90da3f89c511e9ca1"). Esto demuestra que la web funciona bien y que nuestros dos ordenadores y GitHub tienen exactamente la misma versión.
+
 
 ## Respuestas razonadas
 
